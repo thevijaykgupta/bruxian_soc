@@ -1,0 +1,20 @@
+=== bundle ===
+IVERILOG COMPILE FAILED:
+tb/tb_bundle_cosim.sv:92: sorry: break statements not supported.
+=== am ===
+  ... 400 / 500 checked (errors so far: 0)
+  ... 500 / 500 checked (errors so far: 0)
+==================================================
+PASS: all 500 AM cases match the Python golden bit-for-bit.
+==================================================
+tb/tb_am_cosim.sv:227: $finish called at 1375065000 (1ps)
+=== encoder ===
+IVERILOG COMPILE FAILED:
+tb/tb_encoder_cosim.sv:86: sorry: break statements not supported.
+=== core ===
+  ... 400 / 500 checked (errors so far: 0)
+  ... 500 / 500 checked (errors so far: 0)
+==================================================
+PASS: all 500 end-to-end inference cases match the Python golden.
+==================================================
+tb/tb_core_cosim.sv:215: $finish called at 1450165000 (1ps)

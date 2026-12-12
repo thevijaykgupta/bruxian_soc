@@ -1,0 +1,35 @@
+{
+ "python": "3.10.11",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "packages": {
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "sklearn": "1.7.2",
+  "matplotlib": "3.10.8",
+  "mne": "1.12.1",
+  "pytest": "8.3.3",
+  "pynq": null
+ },
+ "tools": {
+  "rtl_simulator": "Icarus Verilog (WSL: Ubuntu)",
+  "vivado": "C:\\Xilinx\\Vivado\\2024.1 (not on PATH; rtl/vivado/build.bat and the scripts find it)",
+  "verilator": "WSL:/usr/bin/verilator",
+  "yosys": "WSL:/usr/bin/yosys",
+  "questa_modelsim": "found, but NO LICENCE (cannot simulate)"
+ },
+ "datasets": {
+  "hdc_emg": true,
+  "capslpdb_edf": [
+   "brux1.edf",
+   "brux2.edf",
+   "n1.edf",
+   "n2.edf",
+   "n3.edf",
+   "n5.edf"
+  ],
+  "bruxsense": false
+ },
+ "deliverables": {
+  "bitstream": true
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "netlist_module": "hdc_bruxism_hdc_bruxism_0_0",
+ "netlist_primitives": {
+  "RAMB36E1": 8,
+  "RAMB18E1": 1,
+  "FDRE": 1953,
+  "FDSE": 45,
+  "CARRY4": 479,
+  "DSP48E1": 0
+ },
+ "result_beats": 67,
+ "register_reads": 626,
+ "update_passes_exercised": 8,
+ "bit_exact_vs_software": true,
+ "runtime_s": 571.5
+}
+POST-IMPLEMENTATION NETLIST MATCHES the software model

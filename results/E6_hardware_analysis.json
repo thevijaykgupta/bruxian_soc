@@ -1,0 +1,370 @@
+{
+ "dataset_note": "PROXY DATA: HDC-EMG forearm gesture dataset (Rahimi et al. 2016), 5 subjects. Not masseter EMG, not sleep bruxism. Verifies algorithms only; no clinical claim.",
+ "environment": {
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "sklearn": "1.7.2",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "timestamp": "2026-11-13 12:05:02"
+ },
+ "experiment": "E6 hardware analysis",
+ "target": "PYNQ-Z2 (xc7z020clg400-1)",
+ "zynq7020_capacity": {
+  "LUT": 53200,
+  "FF": 106400,
+  "BRAM36": 140,
+  "DSP": 220
+ },
+ "config": {
+  "N_FEAT": 8,
+  "N_FRAMES": 4,
+  "N_CLASS": 2,
+  "ACC_W": 8,
+  "W": 40
+ },
+ "rows": [
+  {
+   "D": 1000,
+   "cycles": {
+    "inference": 955,
+    "learn_1_pass": 1030,
+    "learn_2_passes": 1105,
+    "item_memory_init": 9000,
+    "provenance": "exact (RTL cycle model, validated against simulation LAST_CYCLES)"
+   },
+   "latency_at_assumed_clock": {
+    "clock_mhz_ASSUMED": 100.0,
+    "inference_us": 9.55,
+    "learn_worst_us": 11.05,
+    "throughput_windows_per_s": 104712.04188481676,
+    "realtime_margin_vs_100ms_hop": 10471.204188481675,
+    "provenance": "exact cycle count x the 100 MHz clock constraint (timing met in Vivado for D = 2000; other D not implemented); not measured on a board"
+   },
+   "memory_bits": {
+    "item_id_ram": 8000,
+    "item_l0_ram": 1000,
+    "query_ram": 1000,
+    "prototype_ram": 2000,
+    "accumulator_ram": 16000,
+    "total_bits": 28000,
+    "fraction_of_zynq7020_bram": 0.005425347222222222,
+    "provenance": "exact"
+   },
+   "software_reference": {
+    "per_window_us_single": 263.65133390451473,
+    "per_window_us_batched": 54.18266635388136,
+    "provenance": "measured on this laptop CPU (NumPy); NOT the Zynq Cortex-A9"
+   },
+   "resources_yosys": {
+    "LUT": 6114,
+    "LUTRAM_cells": 0,
+    "FF": 1993,
+    "RAMB18E1": 9,
+    "RAMB36E1": 4,
+    "BRAM36_equivalent": 8.5,
+    "DSP48E1": 2,
+    "CARRY4": 480,
+    "LUT_pct_zynq7020": 11.492481203007518,
+    "FF_pct_zynq7020": 1.8731203007518797,
+    "BRAM_pct_zynq7020": 6.071428571428571,
+    "runtime_s": 81.6,
+    "provenance": "estimate (Yosys synth_xilinx, not Vivado)"
+   }
+  },
+  {
+   "D": 2000,
+   "cycles": {
+    "inference": 1905,
+    "learn_1_pass": 2055,
+    "learn_2_passes": 2205,
+    "item_memory_init": 18000,
+    "provenance": "exact (RTL cycle model, validated against simulation LAST_CYCLES)"
+   },
+   "latency_at_assumed_clock": {
+    "clock_mhz_ASSUMED": 100.0,
+    "inference_us": 19.05,
+    "learn_worst_us": 22.05,
+    "throughput_windows_per_s": 52493.43832020997,
+    "realtime_margin_vs_100ms_hop": 5249.343832020998,
+    "provenance": "exact cycle count x the 100 MHz clock constraint (timing met in Vivado for D = 2000; other D not implemented); not measured on a board"
+   },
+   "memory_bits": {
+    "item_id_ram": 16000,
+    "item_l0_ram": 2000,
+    "query_ram": 2000,
+    "prototype_ram": 4000,
+    "accumulator_ram": 32000,
+    "total_bits": 56000,
+    "fraction_of_zynq7020_bram": 0.010850694444444444,
+    "provenance": "exact"
+   },
+   "software_reference": {
+    "per_window_us_single": 737.4146666067342,
+    "per_window_us_batched": 174.13566665103036,
+    "provenance": "measured on this laptop CPU (NumPy); NOT the Zynq Cortex-A9"
+   },
+   "resources_yosys": {
+    "LUT": 6057,
+    "LUTRAM_cells": 0,
+    "FF": 2000,
+    "RAMB18E1": 9,
+    "RAMB36E1": 4,
+    "BRAM36_equivalent": 8.5,
+    "DSP48E1": 3,
+    "CARRY4": 522,
+    "LUT_pct_zynq7020": 11.385338345864662,
+    "FF_pct_zynq7020": 1.8796992481203008,
+    "BRAM_pct_zynq7020": 6.071428571428571,
+    "runtime_s": 82.2,
+    "provenance": "estimate (Yosys synth_xilinx, not Vivado)"
+   }
+  },
+  {
+   "D": 4000,
+   "cycles": {
+    "inference": 3805,
+    "learn_1_pass": 4105,
+    "learn_2_passes": 4405,
+    "item_memory_init": 36000,
+    "provenance": "exact (RTL cycle model, validated against simulation LAST_CYCLES)"
+   },
+   "latency_at_assumed_clock": {
+    "clock_mhz_ASSUMED": 100.0,
+    "inference_us": 38.05,
+    "learn_worst_us": 44.05,
+    "throughput_windows_per_s": 26281.208935611037,
+    "realtime_margin_vs_100ms_hop": 2628.120893561104,
+    "provenance": "exact cycle count x the 100 MHz clock constraint (timing met in Vivado for D = 2000; other D not implemented); not measured on a board"
+   },
+   "memory_bits": {
+    "item_id_ram": 32000,
+    "item_l0_ram": 4000,
+    "query_ram": 4000,
+    "prototype_ram": 8000,
+    "accumulator_ram": 64000,
+    "total_bits": 112000,
+    "fraction_of_zynq7020_bram": 0.021701388888888888,
+    "provenance": "exact"
+   },
+   "software_reference": {
+    "per_window_us_single": 1508.6843337242801,
+    "per_window_us_batched": 516.8173337976139,
+    "provenance": "measured on this laptop CPU (NumPy); NOT the Zynq Cortex-A9"
+   },
+   "resources_yosys": {
+    "LUT": 6099,
+    "LUTRAM_cells": 0,
+    "FF": 2005,
+    "RAMB18E1": 12,
+    "RAMB36E1": 3,
+    "BRAM36_equivalent": 9.0,
+    "DSP48E1": 3,
+    "CARRY4": 523,
+    "LUT_pct_zynq7020": 11.464285714285714,
+    "FF_pct_zynq7020": 1.8843984962406015,
+    "BRAM_pct_zynq7020": 6.428571428571429,
+    "runtime_s": 87.5,
+    "provenance": "estimate (Yosys synth_xilinx, not Vivado)"
+   }
+  },
+  {
+   "D": 6000,
+   "cycles": {
+    "inference": 5705,
+    "learn_1_pass": 6155,
+    "learn_2_passes": 6605,
+    "item_memory_init": 54000,
+    "provenance": "exact (RTL cycle model, validated against simulation LAST_CYCLES)"
+   },
+   "latency_at_assumed_clock": {
+    "clock_mhz_ASSUMED": 100.0,
+    "inference_us": 57.05,
+    "learn_worst_us": 66.05,
+    "throughput_windows_per_s": 17528.483786152497,
+    "realtime_margin_vs_100ms_hop": 1752.8483786152499,
+    "provenance": "exact cycle count x the 100 MHz clock constraint (timing met in Vivado for D = 2000; other D not implemented); not measured on a board"
+   },
+   "memory_bits": {
+    "item_id_ram": 48000,
+    "item_l0_ram": 6000,
+    "query_ram": 6000,
+    "prototype_ram": 12000,
+    "accumulator_ram": 96000,
+    "total_bits": 168000,
+    "fraction_of_zynq7020_bram": 0.032552083333333336,
+    "provenance": "exact"
+   },
+   "software_reference": {
+    "per_window_us_single": 1847.8343333117664,
+    "per_window_us_batched": 745.0056665887435,
+    "provenance": "measured on this laptop CPU (NumPy); NOT the Zynq Cortex-A9"
+   },
+   "resources_yosys": {
+    "LUT": 6104,
+    "LUTRAM_cells": 0,
+    "FF": 2016,
+    "RAMB18E1": 9,
+    "RAMB36E1": 5,
+    "BRAM36_equivalent": 9.5,
+    "DSP48E1": 3,
+    "CARRY4": 496,
+    "LUT_pct_zynq7020": 11.473684210526315,
+    "FF_pct_zynq7020": 1.894736842105263,
+    "BRAM_pct_zynq7020": 6.785714285714286,
+    "runtime_s": 108.4,
+    "provenance": "estimate (Yosys synth_xilinx, not Vivado)"
+   }
+  },
+  {
+   "D": 8000,
+   "cycles": {
+    "inference": 7605,
+    "learn_1_pass": 8205,
+    "learn_2_passes": 8805,
+    "item_memory_init": 72000,
+    "provenance": "exact (RTL cycle model, validated against simulation LAST_CYCLES)"
+   },
+   "latency_at_assumed_clock": {
+    "clock_mhz_ASSUMED": 100.0,
+    "inference_us": 76.05,
+    "learn_worst_us": 88.05,
+    "throughput_windows_per_s": 13149.243918474687,
+    "realtime_margin_vs_100ms_hop": 1314.9243918474688,
+    "provenance": "exact cycle count x the 100 MHz clock constraint (timing met in Vivado for D = 2000; other D not implemented); not measured on a board"
+   },
+   "memory_bits": {
+    "item_id_ram": 64000,
+    "item_l0_ram": 8000,
+    "query_ram": 8000,
+    "prototype_ram": 16000,
+    "accumulator_ram": 128000,
+    "total_bits": 224000,
+    "fraction_of_zynq7020_bram": 0.043402777777777776,
+    "provenance": "exact"
+   },
+   "software_reference": {
+    "per_window_us_single": 1630.8490000665188,
+    "per_window_us_batched": 1189.068666814516,
+    "provenance": "measured on this laptop CPU (NumPy); NOT the Zynq Cortex-A9"
+   },
+   "resources_yosys": {
+    "LUT": 6047,
+    "LUTRAM_cells": 0,
+    "FF": 2010,
+    "RAMB18E1": 14,
+    "RAMB36E1": 3,
+    "BRAM36_equivalent": 10.0,
+    "DSP48E1": 3,
+    "CARRY4": 525,
+    "LUT_pct_zynq7020": 11.36654135338346,
+    "FF_pct_zynq7020": 1.8890977443609023,
+    "BRAM_pct_zynq7020": 7.142857142857143,
+    "runtime_s": 107.4,
+    "provenance": "estimate (Yosys synth_xilinx, not Vivado)"
+   }
+  },
+  {
+   "D": 10000,
+   "cycles": {
+    "inference": 9505,
+    "learn_1_pass": 10255,
+    "learn_2_passes": 11005,
+    "item_memory_init": 90000,
+    "provenance": "exact (RTL cycle model, validated against simulation LAST_CYCLES)"
+   },
+   "latency_at_assumed_clock": {
+    "clock_mhz_ASSUMED": 100.0,
+    "inference_us": 95.05,
+    "learn_worst_us": 110.05,
+    "throughput_windows_per_s": 10520.778537611783,
+    "realtime_margin_vs_100ms_hop": 1052.0778537611784,
+    "provenance": "exact cycle count x the 100 MHz clock constraint (timing met in Vivado for D = 2000; other D not implemented); not measured on a board"
+   },
+   "memory_bits": {
+    "item_id_ram": 80000,
+    "item_l0_ram": 10000,
+    "query_ram": 10000,
+    "prototype_ram": 20000,
+    "accumulator_ram": 160000,
+    "total_bits": 280000,
+    "fraction_of_zynq7020_bram": 0.054253472222222224,
+    "provenance": "exact"
+   },
+   "software_reference": {
+    "per_window_us_single": 1587.0869997888803,
+    "per_window_us_batched": 964.8783334220449,
+    "provenance": "measured on this laptop CPU (NumPy); NOT the Zynq Cortex-A9"
+   },
+   "resources_yosys": {
+    "LUT": 6129,
+    "LUTRAM_cells": 0,
+    "FF": 2014,
+    "RAMB18E1": 14,
+    "RAMB36E1": 3,
+    "BRAM36_equivalent": 10.0,
+    "DSP48E1": 3,
+    "CARRY4": 526,
+    "LUT_pct_zynq7020": 11.520676691729323,
+    "FF_pct_zynq7020": 1.8928571428571428,
+    "BRAM_pct_zynq7020": 7.142857142857143,
+    "runtime_s": 123.8,
+    "provenance": "estimate (Yosys synth_xilinx, not Vivado)"
+   }
+  }
+ ],
+ "vivado": {
+  "available": true,
+  "provenance": "Vivado post-implementation reports (place-and-route), not a board measurement",
+  "whole_system": {
+   "LUT": 6105.0,
+   "FF": 5831.0,
+   "BRAM_tiles": 10.5,
+   "DSP": 0.0,
+   "note": "accelerator + AXI DMA + two AXI interconnects + reset block"
+  },
+  "accelerator_only": {
+   "LUT": 3245.0,
+   "LUT_logic": 3245.0,
+   "LUTRAM": 0.0,
+   "SRL": 0.0,
+   "FF": 1998.0,
+   "RAMB36": 8.0,
+   "RAMB18": 1.0,
+   "DSP": 0.0,
+   "BRAM_tiles": 8.5,
+   "LUT_pct_zynq7020": 6.099624060150376,
+   "FF_pct_zynq7020": 1.8778195488721805,
+   "BRAM_pct_zynq7020": 6.071428571428571
+  },
+  "timing": {
+   "setup_WNS_ns": 0.445,
+   "TNS_ns": 0.0,
+   "failing_endpoints": 0,
+   "hold_WHS_ns": 0.041,
+   "met": true,
+   "constraint_mhz": 100.0,
+   "fmax_estimate_mhz": 104.7,
+   "fmax_note": "1 / (period - WNS) of this implementation run; not a characterised Fmax"
+  },
+  "build_info": [
+   "Generated by rtl/vivado/build.tcl with Vivado 2024.1",
+   "date: Fri Nov 13 00:55:00 +0530 2026",
+   "part: xc7z020clg400-1   FCLK: 100 MHz   setup WNS: 0.445 ns   hold WHS: 0.041 ns",
+   "rtl: hdc_primitives.v bytes=7735 crc32=a3ac45fc",
+   "rtl: hdc_bruxism_core.v bytes=22298 crc32=179ddff0",
+   "rtl: hdc_bruxism_top.v bytes=15902 crc32=fbbab555",
+   "parameters: D=2000 W=40 N_FEAT=8 N_FRAMES=4 N_LEVELS=16 N_CLASS=2 ACC_W=8"
+  ],
+  "power_vendor_estimate": {
+   "total_on_chip_w": 1.468,
+   "dynamic_w": 1.331,
+   "static_w": 0.137,
+   "accelerator_dynamic_w": "0.048",
+   "provenance": "Vivado report_power, vectorless ESTIMATE with default toggle rates; total is dominated by the Zynq processor. NOT a measurement."
+  }
+ },
+ "bitstream": "generated: pynq_deployment/overlay/hdc_bruxism.bit",
+ "power_energy": "no board measurement exists; a Vivado vectorless ESTIMATE is under vivado.power_vendor_estimate; see pynq_deployment/notebooks/04_benchmark.ipynb and docs/BOARD_VALIDATION_TASKS.md"
+}

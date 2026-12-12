@@ -1,0 +1,471 @@
+{
+ "cap": [
+  {
+   "record": "brux1",
+   "channel": "EMG1-EMG2",
+   "fs_hz": 512.0,
+   "duration_h": 3.984,
+   "preprocessing": {
+    "band_hz": [
+     10.0,
+     100.0
+    ],
+    "notch_hz": null,
+    "mains_peak_ratio_50hz": 0.56
+   },
+   "n_burst_candidates": 1889,
+   "burst_candidates_per_hour": 474.19,
+   "n_episode_candidates": 293,
+   "episode_candidates_per_hour": 73.55,
+   "episode_types": {
+    "phasic": 273,
+    "tonic": 9,
+    "mixed": 11
+   },
+   "interpretation": "Rule-based chin-EMG burst candidates. NOT validated bruxism events; no audio/video or masseter channel exists to confirm them.",
+   "edf_hours_present": 3.984,
+   "edf_hours_declared_in_header": 8.983,
+   "sleep_stage_epochs_scored": {
+    "W": 106,
+    "S1": 91,
+    "S2": 482,
+    "MT": 6,
+    "S3": 55,
+    "S4": 112,
+    "REM": 179
+   },
+   "sleep_stage_epochs_with_signal": {
+    "W": 44,
+    "S1": 34,
+    "S2": 144,
+    "MT": 5,
+    "S3": 39,
+    "S4": 99,
+    "REM": 67
+   },
+   "burst_candidates_by_sleep_stage": {
+    "MT": {
+     "epochs": 5,
+     "candidates": 35,
+     "candidates_per_hour": 840.0
+    },
+    "REM": {
+     "epochs": 67,
+     "candidates": 45,
+     "candidates_per_hour": 80.6
+    },
+    "S1": {
+     "epochs": 34,
+     "candidates": 228,
+     "candidates_per_hour": 804.7
+    },
+    "S2": {
+     "epochs": 144,
+     "candidates": 485,
+     "candidates_per_hour": 404.2
+    },
+    "S3": {
+     "epochs": 39,
+     "candidates": 104,
+     "candidates_per_hour": 320.0
+    },
+    "S4": {
+     "epochs": 99,
+     "candidates": 170,
+     "candidates_per_hour": 206.1
+    },
+    "W": {
+     "epochs": 44,
+     "candidates": 314,
+     "candidates_per_hour": 856.4
+    }
+   }
+  },
+  {
+   "record": "brux2",
+   "channel": "EMG1-EMG2",
+   "fs_hz": 256.0,
+   "duration_h": 8.7,
+   "preprocessing": {
+    "band_hz": [
+     10.0,
+     100.0
+    ],
+    "notch_hz": null,
+    "mains_peak_ratio_50hz": 0.14
+   },
+   "n_burst_candidates": 1108,
+   "burst_candidates_per_hour": 127.35,
+   "n_episode_candidates": 146,
+   "episode_candidates_per_hour": 16.78,
+   "episode_types": {
+    "phasic": 84,
+    "tonic": 44,
+    "mixed": 18
+   },
+   "interpretation": "Rule-based chin-EMG burst candidates. NOT validated bruxism events; no audio/video or masseter channel exists to confirm them.",
+   "edf_hours_present": 8.7,
+   "edf_hours_declared_in_header": 8.7,
+   "sleep_stage_epochs_scored": {
+    "W": 127,
+    "S1": 108,
+    "S2": 298,
+    "S3": 123,
+    "S4": 166,
+    "R": 207
+   },
+   "sleep_stage_epochs_with_signal": {
+    "W": 127,
+    "S1": 108,
+    "S2": 298,
+    "S3": 123,
+    "S4": 166,
+    "R": 207
+   },
+   "burst_candidates_by_sleep_stage": {
+    "R": {
+     "epochs": 207,
+     "candidates": 516,
+     "candidates_per_hour": 299.1
+    },
+    "S1": {
+     "epochs": 108,
+     "candidates": 78,
+     "candidates_per_hour": 86.7
+    },
+    "S2": {
+     "epochs": 298,
+     "candidates": 198,
+     "candidates_per_hour": 79.7
+    },
+    "S3": {
+     "epochs": 123,
+     "candidates": 84,
+     "candidates_per_hour": 82.0
+    },
+    "S4": {
+     "epochs": 166,
+     "candidates": 36,
+     "candidates_per_hour": 26.0
+    },
+    "W": {
+     "epochs": 127,
+     "candidates": 148,
+     "candidates_per_hour": 139.8
+    }
+   }
+  },
+  {
+   "record": "n1",
+   "channel": "EMG1-EMG2",
+   "fs_hz": 256.0,
+   "duration_h": 9.617,
+   "preprocessing": {
+    "band_hz": [
+     10.0,
+     100.0
+    ],
+    "notch_hz": null,
+    "mains_peak_ratio_50hz": 0.15
+   },
+   "n_burst_candidates": 676,
+   "burst_candidates_per_hour": 70.29,
+   "n_episode_candidates": 108,
+   "episode_candidates_per_hour": 11.23,
+   "episode_types": {
+    "phasic": 45,
+    "mixed": 15,
+    "tonic": 48
+   },
+   "interpretation": "Rule-based chin-EMG burst candidates. NOT validated bruxism events; no audio/video or masseter channel exists to confirm them.",
+   "edf_hours_present": 9.617,
+   "edf_hours_declared_in_header": 9.617,
+   "sleep_stage_epochs_scored": {
+    "W": 39,
+    "S1": 33,
+    "S2": 508,
+    "S3": 135,
+    "S4": 186,
+    "R": 239
+   },
+   "sleep_stage_epochs_with_signal": {
+    "W": 39,
+    "S1": 33,
+    "S2": 508,
+    "S3": 135,
+    "S4": 186,
+    "R": 239
+   },
+   "burst_candidates_by_sleep_stage": {
+    "R": {
+     "epochs": 239,
+     "candidates": 326,
+     "candidates_per_hour": 163.7
+    },
+    "S1": {
+     "epochs": 33,
+     "candidates": 28,
+     "candidates_per_hour": 101.8
+    },
+    "S2": {
+     "epochs": 508,
+     "candidates": 181,
+     "candidates_per_hour": 42.8
+    },
+    "S3": {
+     "epochs": 135,
+     "candidates": 8,
+     "candidates_per_hour": 7.1
+    },
+    "S4": {
+     "epochs": 186,
+     "candidates": 26,
+     "candidates_per_hour": 16.8
+    },
+    "W": {
+     "epochs": 39,
+     "candidates": 52,
+     "candidates_per_hour": 160.0
+    }
+   }
+  },
+  {
+   "record": "n2",
+   "channel": "EMG1-EMG2",
+   "fs_hz": 512.0,
+   "duration_h": 12.25,
+   "preprocessing": {
+    "band_hz": [
+     10.0,
+     100.0
+    ],
+    "notch_hz": null,
+    "mains_peak_ratio_50hz": 0.15
+   },
+   "n_burst_candidates": 1821,
+   "burst_candidates_per_hour": 148.65,
+   "n_episode_candidates": 219,
+   "episode_candidates_per_hour": 17.88,
+   "episode_types": {
+    "tonic": 39,
+    "phasic": 148,
+    "mixed": 32
+   },
+   "interpretation": "Rule-based chin-EMG burst candidates. NOT validated bruxism events; no audio/video or masseter channel exists to confirm them.",
+   "edf_hours_present": 12.25,
+   "edf_hours_declared_in_header": 12.25,
+   "sleep_stage_epochs_scored": {
+    "W": 143,
+    "S1": 141,
+    "S2": 367,
+    "S3": 83,
+    "S4": 114,
+    "R": 151
+   },
+   "sleep_stage_epochs_with_signal": {
+    "W": 143,
+    "S1": 141,
+    "S2": 367,
+    "S3": 83,
+    "S4": 114,
+    "R": 151
+   },
+   "burst_candidates_by_sleep_stage": {
+    "R": {
+     "epochs": 151,
+     "candidates": 149,
+     "candidates_per_hour": 118.4
+    },
+    "S1": {
+     "epochs": 141,
+     "candidates": 128,
+     "candidates_per_hour": 108.9
+    },
+    "S2": {
+     "epochs": 367,
+     "candidates": 128,
+     "candidates_per_hour": 41.9
+    },
+    "S3": {
+     "epochs": 83,
+     "candidates": 7,
+     "candidates_per_hour": 10.1
+    },
+    "S4": {
+     "epochs": 114,
+     "candidates": 14,
+     "candidates_per_hour": 14.7
+    },
+    "W": {
+     "epochs": 143,
+     "candidates": 400,
+     "candidates_per_hour": 335.7
+    }
+   }
+  },
+  {
+   "record": "n3",
+   "channel": "EMG1-EMG2",
+   "fs_hz": 512.0,
+   "duration_h": 9.184,
+   "preprocessing": {
+    "band_hz": [
+     10.0,
+     100.0
+    ],
+    "notch_hz": null,
+    "mains_peak_ratio_50hz": 0.16
+   },
+   "n_burst_candidates": 835,
+   "burst_candidates_per_hour": 90.92,
+   "n_episode_candidates": 133,
+   "episode_candidates_per_hour": 14.48,
+   "episode_types": {
+    "phasic": 72,
+    "tonic": 43,
+    "mixed": 18
+   },
+   "interpretation": "Rule-based chin-EMG burst candidates. NOT validated bruxism events; no audio/video or masseter channel exists to confirm them.",
+   "edf_hours_present": 9.184,
+   "edf_hours_declared_in_header": 9.184,
+   "sleep_stage_epochs_scored": {
+    "W": 136,
+    "S1": 49,
+    "S2": 347,
+    "S3": 112,
+    "S4": 167,
+    "R": 188
+   },
+   "sleep_stage_epochs_with_signal": {
+    "W": 136,
+    "S1": 49,
+    "S2": 347,
+    "S3": 112,
+    "S4": 167,
+    "R": 188
+   },
+   "burst_candidates_by_sleep_stage": {
+    "R": {
+     "epochs": 188,
+     "candidates": 195,
+     "candidates_per_hour": 124.5
+    },
+    "S1": {
+     "epochs": 49,
+     "candidates": 7,
+     "candidates_per_hour": 17.1
+    },
+    "S2": {
+     "epochs": 347,
+     "candidates": 39,
+     "candidates_per_hour": 13.5
+    },
+    "S3": {
+     "epochs": 112,
+     "candidates": 8,
+     "candidates_per_hour": 8.6
+    },
+    "S4": {
+     "epochs": 167,
+     "candidates": 8,
+     "candidates_per_hour": 5.7
+    },
+    "W": {
+     "epochs": 136,
+     "candidates": 370,
+     "candidates_per_hour": 326.5
+    }
+   }
+  },
+  {
+   "record": "n5",
+   "channel": "EMG1-EMG2",
+   "fs_hz": 512.0,
+   "duration_h": 8.734,
+   "preprocessing": {
+    "band_hz": [
+     10.0,
+     100.0
+    ],
+    "notch_hz": null,
+    "mains_peak_ratio_50hz": 0.15
+   },
+   "n_burst_candidates": 606,
+   "burst_candidates_per_hour": 69.39,
+   "n_episode_candidates": 93,
+   "episode_candidates_per_hour": 10.65,
+   "episode_types": {
+    "mixed": 17,
+    "tonic": 35,
+    "phasic": 41
+   },
+   "interpretation": "Rule-based chin-EMG burst candidates. NOT validated bruxism events; no audio/video or masseter channel exists to confirm them.",
+   "edf_hours_present": 8.734,
+   "edf_hours_declared_in_header": 8.734,
+   "sleep_stage_epochs_scored": {
+    "W": 10,
+    "S1": 49,
+    "S2": 413,
+    "S3": 134,
+    "S4": 169,
+    "R": 232
+   },
+   "sleep_stage_epochs_with_signal": {
+    "W": 10,
+    "S1": 49,
+    "S2": 413,
+    "S3": 134,
+    "S4": 169,
+    "R": 232
+   },
+   "burst_candidates_by_sleep_stage": {
+    "R": {
+     "epochs": 232,
+     "candidates": 288,
+     "candidates_per_hour": 149.0
+    },
+    "S1": {
+     "epochs": 49,
+     "candidates": 69,
+     "candidates_per_hour": 169.0
+    },
+    "S2": {
+     "epochs": 413,
+     "candidates": 139,
+     "candidates_per_hour": 40.4
+    },
+    "S3": {
+     "epochs": 134,
+     "candidates": 12,
+     "candidates_per_hour": 10.7
+    },
+    "S4": {
+     "epochs": 169,
+     "candidates": 17,
+     "candidates_per_hour": 12.1
+    },
+    "W": {
+     "epochs": 10,
+     "candidates": 16,
+     "candidates_per_hour": 192.0
+    }
+   }
+  }
+ ],
+ "hdc_emg": {
+  "dataset": "HDC-EMG",
+  "subject": "S1",
+  "n_windows": 2655,
+  "features": [
+   "ch1:mav",
+   "ch1:wl",
+   "ch2:mav",
+   "ch2:wl",
+   "ch3:mav",
+   "ch3:wl",
+   "ch4:mav",
+   "ch4:wl"
+  ]
+ },
+ "note": "CAP results are signal-processing demonstrations on chin EMG without bruxism labels."
+}

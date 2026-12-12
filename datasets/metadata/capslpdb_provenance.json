@@ -1,0 +1,87 @@
+{
+  "dataset": "CAP Sleep Database v1.0.0",
+  "source_url": "https://physionet.org/content/capslpdb/1.0.0/",
+  "files_base_url": "https://physionet.org/files/capslpdb/1.0.0/",
+  "license": "Open Data Commons Attribution License v1.0",
+  "retrieved_utc": "2026-11-12T15:49:58+00:00",
+  "checksum_source": "https://physionet.org/files/capslpdb/1.0.0/SHA256SUMS.txt",
+  "files": [
+    {
+      "file": "brux1.txt",
+      "status": "already-present",
+      "bytes": 73970,
+      "sha256": "e01d1e4c67e61a050915364c729a8460d3214bcdb4ccc87b64d94ddf75f0f49a"
+    },
+    {
+      "file": "brux1.edf",
+      "status": "already-present",
+      "bytes": 231305216,
+      "sha256": "0371200d2cc98a6a52e78788a85bb440c2c9aab8548f0d6c7af5a3546e697481"
+    },
+    {
+      "file": "brux2.txt",
+      "status": "already-present",
+      "bytes": 76275,
+      "sha256": "db4cf667cc2680e86e688cc154c645acdc209240162b68323b61e9a13ca0b73d"
+    },
+    {
+      "file": "brux2.edf",
+      "status": "already-present",
+      "bytes": 264604672,
+      "sha256": "141487dad3975c0c24a693e6c19ba4809558750bb880299bb21f12a985286646"
+    },
+    {
+      "file": "n1.txt",
+      "status": "already-present",
+      "bytes": 84246,
+      "sha256": "913ffd33166376f7eb46c946377e5b4017ad38809b28757763cb5bfd71004143"
+    },
+    {
+      "file": "n1.edf",
+      "status": "already-present",
+      "bytes": 496456432,
+      "sha256": "25d4e62a7a90d8245c71c7f168e34756238bb6ac7b1d43dcc75818d0331d43f4"
+    },
+    {
+      "file": "n2.txt",
+      "status": "already-present",
+      "bytes": 45163,
+      "sha256": "933b6aeedec614036af82e168e8bb314b8592b30315d31c004f5d058f3ae16a7"
+    },
+    {
+      "file": "n2.edf",
+      "status": "downloaded",
+      "bytes": 372825496,
+      "sha256": "2bea9302fb7a50a10558cddcb9a6666da55799e051b90fc5f4cd661943b68782",
+      "checksum_verified": true
+    },
+    {
+      "file": "n3.txt",
+      "status": "downloaded",
+      "bytes": 44965,
+      "sha256": "ec11945397a2447198a2a0d19bc2993be224f7485192d9adbc3b6449f52d2826",
+      "checksum_verified": true
+    },
+    {
+      "file": "n3.edf",
+      "status": "downloaded",
+      "bytes": 550339550,
+      "sha256": "d3c8e3cace8c2ed6c020ddfdd658ab344fcd0eceeee6b6f12a3d06747cd12ac2",
+      "checksum_verified": true
+    },
+    {
+      "file": "n5.txt",
+      "status": "downloaded",
+      "bytes": 78572,
+      "sha256": "405513f56918cadeb2ea6bf253cf6ee3dabe07c3dae2fc58afa0931cc0ec4f33",
+      "checksum_verified": true
+    },
+    {
+      "file": "n5.edf",
+      "status": "downloaded",
+      "bytes": 523373030,
+      "sha256": "10a3ba52d2f2ee238f5885331c7b0b523c024a8c6e6f3a03ff8432f30fd72942",
+      "checksum_verified": true
+    }
+  ]
+}

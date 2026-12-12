@@ -1,0 +1,9 @@
+CAP Sleep demonstrations:
+  brux1: 1889 burst candidates (474.19/h), 293 episode candidates {'phasic': 273, 'tonic': 9, 'mixed': 11}
+  brux2: 1108 burst candidates (127.35/h), 146 episode candidates {'phasic': 84, 'tonic': 44, 'mixed': 18}
+  n1: 676 burst candidates (70.29/h), 108 episode candidates {'phasic': 45, 'mixed': 15, 'tonic': 48}
+  n2: 1821 burst candidates (148.65/h), 219 episode candidates {'tonic': 39, 'phasic': 148, 'mixed': 32}
+  n3: 835 burst candidates (90.92/h), 133 episode candidates {'phasic': 72, 'tonic': 43, 'mixed': 18}
+HDC-EMG demonstration:
+  HDC-EMG: figures written
+[saved] results/signal_processing_demo.json

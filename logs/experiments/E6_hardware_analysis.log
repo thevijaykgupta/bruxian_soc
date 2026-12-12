@@ -1,0 +1,15 @@
+D=1000: LUT=6114 FF=1993 BRAM36eq=8.5 DSP=2 (81.6 s)
+D=1000: 955 cycles/inference = 9.6 us @ assumed 100 MHz
+D=2000: LUT=6057 FF=2000 BRAM36eq=8.5 DSP=3 (82.2 s)
+D=2000: 1905 cycles/inference = 19.1 us @ assumed 100 MHz
+D=4000: LUT=6099 FF=2005 BRAM36eq=9.0 DSP=3 (87.5 s)
+D=4000: 3805 cycles/inference = 38.0 us @ assumed 100 MHz
+D=6000: LUT=6104 FF=2016 BRAM36eq=9.5 DSP=3 (108.4 s)
+D=6000: 5705 cycles/inference = 57.0 us @ assumed 100 MHz
+D=8000: LUT=6047 FF=2010 BRAM36eq=10.0 DSP=3 (107.4 s)
+D=8000: 7605 cycles/inference = 76.0 us @ assumed 100 MHz
+D=10000: LUT=6129 FF=2014 BRAM36eq=10.0 DSP=3 (123.8 s)
+D=10000: 9505 cycles/inference = 95.0 us @ assumed 100 MHz
+[saved] results\E6_hardware_analysis.json
+[figure] figures\E6_latency.png
+[figure] figures\E6_resources_yosys_estimate.png

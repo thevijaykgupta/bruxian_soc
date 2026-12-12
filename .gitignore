@@ -1,0 +1,15 @@
+# large / private data and generated artefacts are never committed
+datasets/raw/
+datasets/processed/
+upstream/*/
+!upstream/README.md
+build/
+.venv/
+__pycache__/
+*.pyc
+rtl/vivado/build_vivado/
+rtl/vivado/*.log
+rtl/vivado/*.jou
+pynq_deployment/data/
+pynq_deployment/overlay/*.bit
+.pytest_cache/

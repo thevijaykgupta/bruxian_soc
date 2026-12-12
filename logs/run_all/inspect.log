@@ -1,0 +1,13 @@
+CAP Sleep Database:
+  brux1.edf: 18 ch, 3.984 h present (8.983 h declared, TRUNCATED), EMG={'EMG1-EMG2': 512.0} prefilter=['LP:100.00Hz HP:10.00Hz NOTCH:50'], annotations=1418
+  brux2.edf: 18 ch, 8.7 h present (8.7 h declared), EMG={'EMG1-EMG2': 256.0} prefilter=['LP:100.00Hz HP:10.00Hz NOTCH:50'], annotations=1511
+  n1.edf: 21 ch, 9.617 h present (9.617 h declared), EMG={'EMG1-EMG2': 256.0} prefilter=['LP:100.00Hz HP:10.00Hz NOTCH:50'], annotations=1677
+  n2.edf: 15 ch, 12.25 h present (12.25 h declared), EMG={'EMG1-EMG2': 512.0} prefilter=['LP:100.00Hz HP:10.00Hz NOTCH:50'], annotations=1351
+  n3.edf: 23 ch, 9.184 h present (9.184 h declared), EMG={'EMG1-EMG2': 512.0} prefilter=['LP:100.00Hz HP:10.00Hz NOTCH:50'], annotations=1354
+HDC-EMG:
+  S1: 148831 samples, 81 segments, labels {1: 91018, 2: 13897, 3: 13940, 4: 15878, 5: 14098}
+  S2: 139135 samples, 81 segments, labels {1: 72579, 2: 16777, 3: 16239, 4: 17160, 5: 16380}
+  S3: 137573 samples, 81 segments, labels {1: 84759, 2: 12459, 3: 13145, 4: 14133, 5: 13077}
+  S4: 134335 samples, 85 segments, labels {1: 79029, 2: 13912, 3: 13780, 4: 13835, 5: 13779}
+  S5: 98130 samples, 85 segments, labels {1: 62473, 2: 6847, 3: 9024, 4: 9909, 5: 9877}
+BruxSense: NOT AVAILABLE (C:\My works\SOC WORK\P34_SLEEP_BRUXISM_HDC\datasets\raw\bruxsense)

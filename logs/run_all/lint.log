@@ -1,0 +1,6 @@
+lint D=1000: clean
+lint D=2000: clean
+lint D=4000: clean
+lint D=6000: clean
+lint D=8000: clean
+lint D=10000: clean

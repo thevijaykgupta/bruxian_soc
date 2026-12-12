@@ -1,0 +1,3 @@
+D=2000 S3: beats identical=True regs identical=True model identical=True bal.acc 0.325 -> 1.000 (1904 cycles/window, sim 27.3 s)
+[saved] results\E2_sw_vs_rtl_quick.json
+ALL BIT-EXACT: True

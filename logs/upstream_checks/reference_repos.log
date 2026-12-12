@@ -1,0 +1,20 @@
+== nano_hamming ==
+nano_hamming/rtl/nano_hamming.v:21: syntax error
+nano_hamming/rtl/nano_hamming.v:1: error: Syntax error in variable list.
+nano_hamming/rtl/nano_hamming.v:25: syntax error
+/tmp/nh.vvp: Unable to open input file.
+== FPGA-HDC (compile only) ==
+FPGA-HDC/main_tb.v:3: Include file main.v not found
+exit=0
+== HDC_hardware (compile only, verilator lint) ==
+44
+HDC_hardware/src/hdc_classifier.v:68: Include file verilog_params/weight_widths.vh not found
+No top level modules, and no -s option.
+iverilog exit=1
+== AXI-HDC / RCEHDC: VHDL (no VHDL simulator installed: ghdl absent) ==
+ghdl not found
+== nano_hamming (Verilog-2005 mode; fails in SV mode because it names a reg 'dist') ==
+ERROR: nano_hamming/tb/nano_hamming_tb.v:29: $fatal's finish number must be numeric.
+ERROR: nano_hamming/tb/nano_hamming_tb.v:34: $fatal's finish number must be numeric.
+== FPGA-HDC ==
+compile exit=0

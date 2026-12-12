@@ -1,0 +1,37 @@
+{
+ "what": "post-implementation FUNCTIONAL simulation of the routed accelerator netlist (xsim, unisims)",
+ "not": "no SDF timing back-annotation; not a board test",
+ "vivado": "C:\\Xilinx\\Vivado\\2024.1",
+ "routed_checkpoint": "C:\\Users\\thevi\\p34_vivado_build\\hdc_bruxism.runs\\impl_1\\hdc_bruxism_wrapper_routed.dcp",
+ "netlist_module": "hdc_bruxism_hdc_bruxism_0_0",
+ "netlist_primitives": {
+  "RAMB36E1": 8,
+  "RAMB18E1": 1,
+  "FDRE": 1953,
+  "FDSE": 45,
+  "CARRY4": 479,
+  "DSP48E1": 0
+ },
+ "extra_cell_inputs_tied_to_aresetn": [
+  "pwropt"
+ ],
+ "extra_input_note": "BRAM read-enable gating added by Vivado power optimisation; in the real design it is driven by the reset block (enabled whenever out of reset)",
+ "config": {
+  "D": 2000,
+  "W": 40,
+  "n_feat": 8,
+  "n_frames": 4,
+  "n_levels": 16,
+  "n_class": 2,
+  "acc_w": 8,
+  "seed": 495397697
+ },
+ "back_pressure": true,
+ "result_beats": 67,
+ "register_reads": 626,
+ "update_passes_exercised": 8,
+ "mismatching_result_beats": [],
+ "mismatching_register_reads": [],
+ "bit_exact_vs_software": true,
+ "runtime_s": 571.5
+}

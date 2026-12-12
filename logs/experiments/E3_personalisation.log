@@ -1,0 +1,43 @@
+  target S1 k=5: generic=0.841 adapt_error=0.899 adapt_accumulate=0.883 scratch=0.914 lda_k=0.903 mlp_k=0.937 lda_pooled=0.447
+  target S1 k=10: generic=0.841 adapt_error=0.923 adapt_accumulate=0.888 scratch=0.910 lda_k=0.938 mlp_k=0.947 lda_pooled=0.457
+  target S1 k=20: generic=0.841 adapt_error=0.981 adapt_accumulate=0.889 scratch=0.925 lda_k=0.965 mlp_k=0.979 lda_pooled=0.788
+  target S1 k=50: generic=0.841 adapt_error=0.999 adapt_accumulate=0.891 scratch=0.930 lda_k=0.974 mlp_k=0.990 lda_pooled=0.967
+  target S2 k=5: generic=0.809 adapt_error=0.937 adapt_accumulate=0.874 scratch=0.953 lda_k=0.966 mlp_k=0.857 lda_pooled=0.449
+  target S2 k=10: generic=0.809 adapt_error=0.984 adapt_accumulate=0.876 scratch=0.967 lda_k=0.974 mlp_k=0.965 lda_pooled=0.452
+  target S2 k=20: generic=0.809 adapt_error=0.997 adapt_accumulate=0.839 scratch=0.985 lda_k=0.986 mlp_k=0.994 lda_pooled=0.457
+  target S2 k=50: generic=0.809 adapt_error=0.998 adapt_accumulate=0.832 scratch=0.991 lda_k=0.983 mlp_k=0.997 lda_pooled=0.477
+  target S3 k=5: generic=0.348 adapt_error=0.956 adapt_accumulate=0.915 scratch=0.973 lda_k=0.985 mlp_k=0.988 lda_pooled=0.382
+  target S3 k=10: generic=0.348 adapt_error=0.970 adapt_accumulate=0.901 scratch=0.961 lda_k=0.974 mlp_k=0.917 lda_pooled=0.387
+  target S3 k=20: generic=0.348 adapt_error=0.996 adapt_accumulate=0.899 scratch=0.960 lda_k=0.970 mlp_k=0.992 lda_pooled=0.444
+  target S3 k=50: generic=0.348 adapt_error=0.999 adapt_accumulate=0.905 scratch=0.981 lda_k=0.972 mlp_k=0.993 lda_pooled=0.850
+  target S4 k=5: generic=0.823 adapt_error=0.876 adapt_accumulate=0.851 scratch=0.868 lda_k=0.873 mlp_k=0.876 lda_pooled=0.570
+  target S4 k=10: generic=0.823 adapt_error=0.894 adapt_accumulate=0.851 scratch=0.890 lda_k=0.898 mlp_k=0.893 lda_pooled=0.587
+  target S4 k=20: generic=0.823 adapt_error=0.914 adapt_accumulate=0.871 scratch=0.898 lda_k=0.912 mlp_k=0.909 lda_pooled=0.678
+  target S4 k=50: generic=0.823 adapt_error=0.930 adapt_accumulate=0.876 scratch=0.916 lda_k=0.943 mlp_k=0.939 lda_pooled=0.864
+  target S5 k=5: generic=0.883 adapt_error=0.940 adapt_accumulate=0.912 scratch=0.960 lda_k=0.980 mlp_k=0.935 lda_pooled=0.853
+  target S5 k=10: generic=0.883 adapt_error=0.972 adapt_accumulate=0.907 scratch=0.957 lda_k=0.999 mlp_k=0.958 lda_pooled=0.982
+  target S5 k=20: generic=0.883 adapt_error=0.985 adapt_accumulate=0.910 scratch=0.967 lda_k=1.000 mlp_k=0.996 lda_pooled=0.990
+  target S5 k=50: generic=0.883 adapt_error=0.998 adapt_accumulate=0.908 scratch=0.984 lda_k=1.000 mlp_k=1.000 lda_pooled=1.000
+  gesture S1 k=5: generic=0.192 adapt_error=0.986 adapt_accumulate=0.984 scratch=0.985 lda_k=0.990 mlp_k=0.971 lda_pooled=0.447
+  gesture S1 k=10: generic=0.192 adapt_error=0.988 adapt_accumulate=0.984 scratch=0.985 lda_k=0.992 mlp_k=0.982 lda_pooled=0.684
+  gesture S1 k=20: generic=0.192 adapt_error=0.993 adapt_accumulate=0.984 scratch=0.986 lda_k=0.997 mlp_k=0.981 lda_pooled=0.754
+  gesture S1 k=50: generic=0.192 adapt_error=0.994 adapt_accumulate=0.985 scratch=0.986 lda_k=0.998 mlp_k=0.992 lda_pooled=0.874
+  gesture S2 k=5: generic=0.442 adapt_error=0.908 adapt_accumulate=0.906 scratch=0.900 lda_k=0.925 mlp_k=0.912 lda_pooled=0.531
+  gesture S2 k=10: generic=0.442 adapt_error=0.949 adapt_accumulate=0.917 scratch=0.917 lda_k=0.945 mlp_k=0.939 lda_pooled=0.637
+  gesture S2 k=20: generic=0.442 adapt_error=0.976 adapt_accumulate=0.927 scratch=0.948 lda_k=0.967 mlp_k=0.971 lda_pooled=0.730
+  gesture S2 k=50: generic=0.442 adapt_error=0.976 adapt_accumulate=0.910 scratch=0.945 lda_k=0.960 mlp_k=0.981 lda_pooled=0.869
+  gesture S3 k=5: generic=0.189 adapt_error=0.961 adapt_accumulate=0.942 scratch=0.965 lda_k=0.974 mlp_k=0.917 lda_pooled=0.205
+  gesture S3 k=10: generic=0.189 adapt_error=0.977 adapt_accumulate=0.973 scratch=0.981 lda_k=0.982 mlp_k=0.954 lda_pooled=0.305
+  gesture S3 k=20: generic=0.189 adapt_error=0.987 adapt_accumulate=0.985 scratch=0.985 lda_k=0.990 mlp_k=0.975 lda_pooled=0.625
+  gesture S3 k=50: generic=0.189 adapt_error=0.986 adapt_accumulate=0.988 scratch=0.987 lda_k=0.990 mlp_k=0.990 lda_pooled=0.849
+  gesture S4 k=5: generic=0.426 adapt_error=0.915 adapt_accumulate=0.920 scratch=0.926 lda_k=0.956 mlp_k=0.895 lda_pooled=0.271
+  gesture S4 k=10: generic=0.426 adapt_error=0.930 adapt_accumulate=0.919 scratch=0.929 lda_k=0.955 mlp_k=0.923 lda_pooled=0.371
+  gesture S4 k=20: generic=0.426 adapt_error=0.936 adapt_accumulate=0.938 scratch=0.933 lda_k=0.964 mlp_k=0.940 lda_pooled=0.751
+  gesture S4 k=50: generic=0.426 adapt_error=0.947 adapt_accumulate=0.940 scratch=0.936 lda_k=0.957 mlp_k=0.947 lda_pooled=0.926
+  gesture S5 k=5: generic=0.730 adapt_error=0.879 adapt_accumulate=0.873 scratch=0.903 lda_k=0.948 mlp_k=0.817 lda_pooled=0.533
+  gesture S5 k=10: generic=0.730 adapt_error=0.902 adapt_accumulate=0.890 scratch=0.895 lda_k=0.973 mlp_k=0.908 lda_pooled=0.708
+  gesture S5 k=20: generic=0.730 adapt_error=0.862 adapt_accumulate=0.884 scratch=0.893 lda_k=0.979 mlp_k=0.898 lda_pooled=0.847
+  gesture S5 k=50: generic=0.730 adapt_error=0.885 adapt_accumulate=0.903 scratch=0.899 lda_k=0.989 mlp_k=0.921 lda_pooled=0.952
+[saved] results\E3_personalisation.json
+[figure] figures\E3_personalisation_target.png
+[figure] figures\E3_personalisation_gesture.png

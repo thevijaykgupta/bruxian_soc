@@ -1,0 +1,4 @@
+  OK  test_disjoint_no_overlap
+  OK  test_hdc1_full_recording_has_overlap
+  OK  test_protocol_test_set_from_config
+All split tests passed.

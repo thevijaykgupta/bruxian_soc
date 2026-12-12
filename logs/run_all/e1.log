@@ -1,0 +1,6 @@
+  target D=1000 seed=0x1d872b41 done
+target D=1000: generic=0.752 adapted=0.969 subject-specific=0.895
+  target D=2000 seed=0x1d872b41 done
+target D=2000: generic=0.741 adapted=0.977 subject-specific=0.894
+[saved] results\E1_dimension_sweep_quick.json
+[figure] figures\E1_dimension_sweep_target.png

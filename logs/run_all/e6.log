@@ -1,0 +1,4 @@
+D=1000: 954 cycles/inference = 9.5 us @ assumed 100 MHz
+D=2000: 1904 cycles/inference = 19.0 us @ assumed 100 MHz
+[saved] results\E6_hardware_analysis_quick.json
+[figure] figures\E6_latency.png

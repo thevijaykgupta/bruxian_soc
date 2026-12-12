@@ -1,0 +1,22 @@
+  target S1 k=5: generic=0.841 adapt_error=0.915 adapt_accumulate=0.890 scratch=0.947 lda_k=0.893 mlp_k=0.953 lda_pooled=0.448
+  target S1 k=10: generic=0.841 adapt_error=0.922 adapt_accumulate=0.886 scratch=0.907 lda_k=0.950 mlp_k=0.953 lda_pooled=0.457
+  target S1 k=20: generic=0.841 adapt_error=0.986 adapt_accumulate=0.892 scratch=0.938 lda_k=0.962 mlp_k=0.992 lda_pooled=0.791
+  target S1 k=50: generic=0.841 adapt_error=1.000 adapt_accumulate=0.891 scratch=0.942 lda_k=0.976 mlp_k=0.987 lda_pooled=0.959
+  target S2 k=5: generic=0.809 adapt_error=0.935 adapt_accumulate=0.842 scratch=0.982 lda_k=0.979 mlp_k=0.936 lda_pooled=0.448
+  target S2 k=10: generic=0.809 adapt_error=0.985 adapt_accumulate=0.869 scratch=0.922 lda_k=0.939 mlp_k=0.952 lda_pooled=0.451
+  target S2 k=20: generic=0.809 adapt_error=0.995 adapt_accumulate=0.815 scratch=0.988 lda_k=0.984 mlp_k=0.996 lda_pooled=0.458
+  target S2 k=50: generic=0.809 adapt_error=0.997 adapt_accumulate=0.851 scratch=0.996 lda_k=0.985 mlp_k=0.995 lda_pooled=0.484
+  target S3 k=5: generic=0.348 adapt_error=0.957 adapt_accumulate=0.899 scratch=0.976 lda_k=0.991 mlp_k=0.992 lda_pooled=0.381
+  target S3 k=10: generic=0.348 adapt_error=0.916 adapt_accumulate=0.896 scratch=0.899 lda_k=0.983 mlp_k=0.889 lda_pooled=0.387
+  target S3 k=20: generic=0.348 adapt_error=1.000 adapt_accumulate=0.899 scratch=0.993 lda_k=0.969 mlp_k=0.995 lda_pooled=0.452
+  target S3 k=50: generic=0.348 adapt_error=1.000 adapt_accumulate=0.922 scratch=0.972 lda_k=0.969 mlp_k=0.991 lda_pooled=0.856
+  target S4 k=5: generic=0.823 adapt_error=0.874 adapt_accumulate=0.826 scratch=0.836 lda_k=0.868 mlp_k=0.862 lda_pooled=0.573
+  target S4 k=10: generic=0.823 adapt_error=0.882 adapt_accumulate=0.872 scratch=0.905 lda_k=0.913 mlp_k=0.908 lda_pooled=0.584
+  target S4 k=20: generic=0.823 adapt_error=0.909 adapt_accumulate=0.870 scratch=0.899 lda_k=0.910 mlp_k=0.892 lda_pooled=0.663
+  target S4 k=50: generic=0.823 adapt_error=0.917 adapt_accumulate=0.877 scratch=0.904 lda_k=0.939 mlp_k=0.937 lda_pooled=0.859
+  target S5 k=5: generic=0.883 adapt_error=0.945 adapt_accumulate=0.928 scratch=0.975 lda_k=1.000 mlp_k=0.951 lda_pooled=0.849
+  target S5 k=10: generic=0.883 adapt_error=0.918 adapt_accumulate=0.900 scratch=0.933 lda_k=0.995 mlp_k=0.938 lda_pooled=0.981
+  target S5 k=20: generic=0.883 adapt_error=0.998 adapt_accumulate=0.907 scratch=0.955 lda_k=1.000 mlp_k=0.999 lda_pooled=0.991
+  target S5 k=50: generic=0.883 adapt_error=1.000 adapt_accumulate=0.909 scratch=0.989 lda_k=1.000 mlp_k=1.000 lda_pooled=1.000
+[saved] results\E3_personalisation_quick.json
+[figure] figures\E3_personalisation_target.png

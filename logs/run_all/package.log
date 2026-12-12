@@ -1,0 +1,3 @@
+synced: {'rtl/src': 3, 'rtl/constraints': 1, 'rtl/testbench': 1, 'python/p34hdc': 19, 'rtl/vivado': 3, 'docs': 4}
+demo data: {'subject': 'S3', 'task': 'target (label 2 = event, everything else = non-event)', 'n_adapt_windows': 1129, 'n_test_windows': 1301, 'adapt_class_counts': [1024, 105], 'test_class_counts': [1195, 106]}
+wrote pynq_deployment/MANIFEST.json

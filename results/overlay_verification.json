@@ -1,0 +1,83 @@
+{
+ "what": "static verification of overlay files; not a board test",
+ "bit": {
+  "file_bytes": 1283585,
+  "design": "hdc_bruxism_wrapper;COMPRESS=TRUE;UserID=0XFFFFFFFF;Version=2024.1",
+  "part": "7z020clg400",
+  "date": "2026/11/13",
+  "time": "00:54:38",
+  "payload_bytes": 1283456,
+  "header_bytes": 129,
+  "sync_word_present": true
+ },
+ "hwh": {
+  "vivado": "2024.1",
+  "timestamp": "Fri Nov 13 00:45:41 2026",
+  "system": {
+   "ARCH": "zynq",
+   "DEVICE": "7z020",
+   "NAME": "hdc_bruxism",
+   "PACKAGE": "clg400",
+   "SPEEDGRADE": "-1"
+  },
+  "instances": {
+   "axi_dma_0": "axi_dma",
+   "axi_mem_intercon": "axi_interconnect",
+   "hdc_bruxism_0": "hdc_bruxism_top",
+   "processing_system7_0": "processing_system7",
+   "ps7_0_axi_periph": "axi_interconnect",
+   "rst_ps7_0_100M": "proc_sys_reset",
+   "xlconcat_0": "xlconcat"
+  }
+ },
+ "checks": {
+  "bit: design is the block-design wrapper": true,
+  "bit: part is xc7z020clg400 (PYNQ-Z2)": true,
+  "bit: configuration sync word present": true,
+  "bit: length field matches file size": true,
+  "hwh: device 7z020 / clg400 / zynq": true,
+  "hwh: design name hdc_bruxism": true,
+  "same build: bitstream written 0-90 min after the hand-off": true,
+  "same build: identical Vivado version": true,
+  "same build: wrapper name derives from hwh design name": true,
+  "bitstream built from the RTL now in rtl/src and pynq_deployment/rtl/src": true,
+  "timing met (setup and hold slack >= 0)": true,
+  "driver: IP instance 'hdc_bruxism_0' exists (default ip_name)": true,
+  "driver: IP instance 'axi_dma_0' exists (default dma_name)": true,
+  "hwh parameters equal BUILD_INFO parameters": true,
+  "address window covers every register the driver uses": true,
+  "accelerator control bus is 's_axi' on M_AXI_GP0": true,
+  "every driver register offset is decoded in the RTL": true,
+  "DMA: simple mode (no scatter-gather), as pynq.lib.dma expects": true,
+  "DMA: 32-bit stream data both directions": true,
+  "DMA: length register wide enough for the driver's largest batch": true,
+  "PS: FCLK0 = 100 MHz as constrained": true,
+  "PS: PYNQ-Z2 DDR part and 50 MHz crystal": true,
+  "PS: fabric interrupt enabled and concat present": true,
+  "demo factory model exists for this bitstream's dimension": true,
+  "notebook emulator fallback uses the same configuration": true
+ },
+ "notes": {
+  "hwh_generated": "2026-11-13 00:45:41",
+  "bit_generated": "2026-11-13 00:54:38",
+  "minutes_between": 8.9,
+  "setup_wns_ns": 0.445,
+  "hold_whs_ns": 0.041,
+  "accelerator_parameters": {
+   "D": "2000",
+   "W": "40",
+   "N_FEAT": "8",
+   "N_FRAMES": "4",
+   "N_LEVELS": "16",
+   "N_CLASS": "2",
+   "ACC_W": "8"
+  },
+  "accelerator_address": "0x40000000-0x40000FFF via M_AXI_GP0",
+  "dma_address": "0x40400000-0x4040FFFF",
+  "dma_max_transfer_bytes": 67108863,
+  "driver_max_batch_bytes": 5120,
+  "fclk0_mhz": "100",
+  "ddr_part": "MT41J256M16 RE-125"
+ },
+ "passed": true
+}

@@ -1,0 +1,1302 @@
+{
+ "dataset": "CAP Sleep Database v1.0.0",
+ "dir": "datasets\\raw\\capslpdb",
+ "records": {
+  "brux1": {
+   "file": "brux1.edf",
+   "n_channels": 18,
+   "ch_names": [
+    "Fp2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "F8-T4",
+    "T4-T6",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "F7-T3",
+    "T3-T5",
+    "C4-A1",
+    "ROC-LOC",
+    "EMG1-EMG2",
+    "ECG1-ECG2",
+    "DX1-DX2",
+    "SX1-SX2"
+   ],
+   "sfreq_hz": 512.0,
+   "duration_s": 14341.0,
+   "duration_h": 3.984,
+   "meas_date": "2010-01-01 21:54:57+00:00",
+   "highpass_hz": 10.0,
+   "lowpass_hz": 30.0,
+   "emg_like_channels": [
+    "EMG1-EMG2"
+   ],
+   "header_audit": {
+    "start_date": "01.01.10",
+    "start_time": "21.54.57",
+    "record_duration_s": 1.0,
+    "records_declared_in_header": 32340,
+    "records_present_in_file": 14341.54,
+    "hours_declared": 8.983,
+    "hours_present": 3.984,
+    "truncated": true,
+    "channels": [
+     {
+      "label": "Fp2-F4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG Fp2-F4"
+     },
+     {
+      "label": "F4-C4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F4-C4"
+     },
+     {
+      "label": "C4-P4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-P4"
+     },
+     {
+      "label": "P4-O2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P4-O2"
+     },
+     {
+      "label": "F8-T4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F8-T4"
+     },
+     {
+      "label": "T4-T6",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG T4-T6"
+     },
+     {
+      "label": "FP1-F3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG FP1-F3"
+     },
+     {
+      "label": "F3-C3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F3-C3"
+     },
+     {
+      "label": "C3-P3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C3-P3"
+     },
+     {
+      "label": "P3-O1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P3-O1"
+     },
+     {
+      "label": "F7-T3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F7-T3"
+     },
+     {
+      "label": "T3-T5",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG T3-T5"
+     },
+     {
+      "label": "C4-A1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-A1"
+     },
+     {
+      "label": "ROC-LOC",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EOG"
+     },
+     {
+      "label": "EMG1-EMG2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EEG EMG1-EMG2"
+     },
+     {
+      "label": "ECG1-ECG2",
+      "native_fs_hz": 512.0,
+      "unit": "mV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG ECG1-ECG2"
+     },
+     {
+      "label": "DX1-DX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SX1-SX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     }
+    ]
+   },
+   "emg_native_fs_hz": {
+    "EMG1-EMG2": 512.0
+   },
+   "emg_acquisition_prefilter": {
+    "EMG1-EMG2": "LP:100.00Hz HP:10.00Hz NOTCH:50"
+   },
+   "has_masseter_channel": false,
+   "annotation_rows": 1418,
+   "annotation_first_clock": "22.18.17",
+   "annotation_last_clock": "6.53.17",
+   "annotation_start_offset_s": 1400.0,
+   "annotation_event_types": {
+    "SLEEP-S2": 482,
+    "MCAP-A1": 207,
+    "SLEEP-REM": 179,
+    "MCAP-A3": 145,
+    "SLEEP-S4": 112,
+    "SLEEP-S0": 106,
+    "SLEEP-S1": 91,
+    "SLEEP-S3": 55,
+    "MCAP-A2": 35,
+    "SLEEP-MT": 6
+   },
+   "sleep_stage_counts": {
+    "W": 106,
+    "S1": 91,
+    "S2": 482,
+    "MT": 6,
+    "S3": 55,
+    "S4": 112,
+    "REM": 179
+   },
+   "contains_bruxism_event_labels": false
+  },
+  "brux2": {
+   "file": "brux2.edf",
+   "n_channels": 18,
+   "ch_names": [
+    "Fp2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "F8-T4",
+    "T4-T6",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "F7-T3",
+    "T3-T5",
+    "C4-A1",
+    "ROC-LOC",
+    "EMG1-EMG2",
+    "ECG1-ECG2",
+    "DX1-DX2",
+    "SX1-SX2"
+   ],
+   "sfreq_hz": 256.0,
+   "duration_s": 31321.0,
+   "duration_h": 8.7,
+   "meas_date": "2002-01-01 22:05:16+00:00",
+   "highpass_hz": 10.0,
+   "lowpass_hz": 30.0,
+   "emg_like_channels": [
+    "EMG1-EMG2"
+   ],
+   "header_audit": {
+    "start_date": "01.01.02",
+    "start_time": "22.05.16",
+    "record_duration_s": 1.0,
+    "records_declared_in_header": 31321,
+    "records_present_in_file": 31321.0,
+    "hours_declared": 8.7,
+    "hours_present": 8.7,
+    "truncated": false,
+    "channels": [
+     {
+      "label": "Fp2-F4",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG Fp2-F4"
+     },
+     {
+      "label": "F4-C4",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F4-C4"
+     },
+     {
+      "label": "C4-P4",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-P4"
+     },
+     {
+      "label": "P4-O2",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P4-O2"
+     },
+     {
+      "label": "F8-T4",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F8-T4"
+     },
+     {
+      "label": "T4-T6",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG T4-T6"
+     },
+     {
+      "label": "FP1-F3",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG FP1-F3"
+     },
+     {
+      "label": "F3-C3",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F3-C3"
+     },
+     {
+      "label": "C3-P3",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C3-P3"
+     },
+     {
+      "label": "P3-O1",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P3-O1"
+     },
+     {
+      "label": "F7-T3",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F7-T3"
+     },
+     {
+      "label": "T3-T5",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG T3-T5"
+     },
+     {
+      "label": "C4-A1",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-A1"
+     },
+     {
+      "label": "ROC-LOC",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EOG"
+     },
+     {
+      "label": "EMG1-EMG2",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EEG EMG1-EMG2"
+     },
+     {
+      "label": "ECG1-ECG2",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG ECG1-ECG2"
+     },
+     {
+      "label": "DX1-DX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SX1-SX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     }
+    ]
+   },
+   "emg_native_fs_hz": {
+    "EMG1-EMG2": 256.0
+   },
+   "emg_acquisition_prefilter": {
+    "EMG1-EMG2": "LP:100.00Hz HP:10.00Hz NOTCH:50"
+   },
+   "has_masseter_channel": false,
+   "annotation_rows": 1511,
+   "annotation_first_clock": "22:08:16",
+   "annotation_last_clock": "06:46:16",
+   "annotation_start_offset_s": 180.0,
+   "annotation_event_types": {
+    "SLEEP-S2": 298,
+    "MCAP-A1": 228,
+    "MCAP-A3": 207,
+    "SLEEP-REM": 207,
+    "SLEEP-S4": 166,
+    "SLEEP-S0": 127,
+    "SLEEP-S3": 123,
+    "SLEEP-S1": 108,
+    "MCAP-A2": 47
+   },
+   "sleep_stage_counts": {
+    "W": 127,
+    "S1": 108,
+    "S2": 298,
+    "S3": 123,
+    "S4": 166,
+    "R": 207
+   },
+   "contains_bruxism_event_labels": false
+  },
+  "n1": {
+   "file": "n1.edf",
+   "n_channels": 21,
+   "ch_names": [
+    "ROC-LOC",
+    "LOC-ROC",
+    "F2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "F1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "C4-A1",
+    "EMG1-EMG2",
+    "ECG1-ECG2",
+    "TERMISTORE",
+    "TORACE",
+    "ADDOME",
+    "Dx1-DX2",
+    "SX1-SX2",
+    "Posizione",
+    "HR",
+    "SpO2"
+   ],
+   "sfreq_hz": 512.0,
+   "duration_s": 34620.0,
+   "duration_h": 9.617,
+   "meas_date": "2009-01-01 22:06:03+00:00",
+   "highpass_hz": 0.0,
+   "lowpass_hz": 256.0,
+   "emg_like_channels": [
+    "EMG1-EMG2"
+   ],
+   "header_audit": {
+    "start_date": "01.01.09",
+    "start_time": "22.06.03",
+    "record_duration_s": 1.0,
+    "records_declared_in_header": 34620,
+    "records_present_in_file": 34620.0,
+    "hours_declared": 9.617,
+    "hours_present": 9.617,
+    "truncated": false,
+    "channels": [
+     {
+      "label": "ROC-LOC",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG ROC-LOC"
+     },
+     {
+      "label": "LOC-ROC",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG LOC-ROC"
+     },
+     {
+      "label": "F2-F4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F2-F4"
+     },
+     {
+      "label": "F4-C4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F4-C4"
+     },
+     {
+      "label": "C4-P4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-P4"
+     },
+     {
+      "label": "P4-O2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P4-O2"
+     },
+     {
+      "label": "F1-F3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F1-F3"
+     },
+     {
+      "label": "F3-C3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F3-C3"
+     },
+     {
+      "label": "C3-P3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C3-P3"
+     },
+     {
+      "label": "P3-O1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P3-O1"
+     },
+     {
+      "label": "C4-A1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-A1"
+     },
+     {
+      "label": "EMG1-EMG2",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "ECG1-ECG2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG ECG1-ECG2"
+     },
+     {
+      "label": "TERMISTORE",
+      "native_fs_hz": 64.0,
+      "unit": "uV",
+      "prefilter": "LP:3.00Hz HP:0.05Hz NOTCH:50",
+      "transducer": "HP"
+     },
+     {
+      "label": "TORACE",
+      "native_fs_hz": 64.0,
+      "unit": "mV",
+      "prefilter": "LP:3.00Hz HP:0.05Hz NOTCH:50",
+      "transducer": "HP"
+     },
+     {
+      "label": "ADDOME",
+      "native_fs_hz": 64.0,
+      "unit": "mV",
+      "prefilter": "LP:3.00Hz HP:0.05Hz NOTCH:50",
+      "transducer": "HP"
+     },
+     {
+      "label": "Dx1-DX2",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SX1-SX2",
+      "native_fs_hz": 256.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "Posizione",
+      "native_fs_hz": 64.0,
+      "unit": "",
+      "prefilter": "",
+      "transducer": "DC"
+     },
+     {
+      "label": "HR",
+      "native_fs_hz": 1.0,
+      "unit": "BPM",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "SpO2",
+      "native_fs_hz": 1.0,
+      "unit": "%",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     }
+    ]
+   },
+   "emg_native_fs_hz": {
+    "EMG1-EMG2": 256.0
+   },
+   "emg_acquisition_prefilter": {
+    "EMG1-EMG2": "LP:100.00Hz HP:10.00Hz NOTCH:50"
+   },
+   "has_masseter_channel": false,
+   "annotation_rows": 1677,
+   "annotation_first_clock": "22:09:33",
+   "annotation_last_clock": "07:42:33",
+   "annotation_start_offset_s": 210.0,
+   "annotation_event_types": {
+    "SLEEP-S2": 508,
+    "MCAP-A1": 363,
+    "SLEEP-REM": 239,
+    "SLEEP-S4": 186,
+    "SLEEP-S3": 135,
+    "MCAP-A2": 94,
+    "MCAP-A3": 80,
+    "SLEEP-S0": 39,
+    "SLEEP-S1": 33
+   },
+   "sleep_stage_counts": {
+    "W": 39,
+    "S1": 33,
+    "S2": 508,
+    "S3": 135,
+    "S4": 186,
+    "R": 239
+   },
+   "contains_bruxism_event_labels": false
+  },
+  "n2": {
+   "file": "n2.edf",
+   "n_channels": 15,
+   "ch_names": [
+    "Fp2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "C4-A1",
+    "ROC-LOC",
+    "EMG1-EMG2",
+    "ECG1-ECG2",
+    "DX1-DX2",
+    "SX1-SX2",
+    "SAO2",
+    "HR",
+    "PLETH",
+    "STAT",
+    "MIC"
+   ],
+   "sfreq_hz": 512.0,
+   "duration_s": 44100.0,
+   "duration_h": 12.25,
+   "meas_date": "2009-01-01 19:12:06+00:00",
+   "highpass_hz": 10.0,
+   "lowpass_hz": 30.0,
+   "emg_like_channels": [
+    "EMG1-EMG2"
+   ],
+   "header_audit": {
+    "start_date": "01.01.09",
+    "start_time": "19.12.06",
+    "record_duration_s": 1.0,
+    "records_declared_in_header": 44100,
+    "records_present_in_file": 44100.0,
+    "hours_declared": 12.25,
+    "hours_present": 12.25,
+    "truncated": false,
+    "channels": [
+     {
+      "label": "Fp2-F4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG Fp2-F4"
+     },
+     {
+      "label": "F4-C4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F4-C4"
+     },
+     {
+      "label": "C4-P4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-P4"
+     },
+     {
+      "label": "P4-O2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P4-O2"
+     },
+     {
+      "label": "C4-A1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-A1"
+     },
+     {
+      "label": "ROC-LOC",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EOG"
+     },
+     {
+      "label": "EMG1-EMG2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EEG EMG1-EMG2"
+     },
+     {
+      "label": "ECG1-ECG2",
+      "native_fs_hz": 512.0,
+      "unit": "mV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG ECG1-ECG2"
+     },
+     {
+      "label": "DX1-DX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SX1-SX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SAO2",
+      "native_fs_hz": 1.0,
+      "unit": "%",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "HR",
+      "native_fs_hz": 1.0,
+      "unit": "BPM",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "PLETH",
+      "native_fs_hz": 128.0,
+      "unit": "mV",
+      "prefilter": "",
+      "transducer": "Pwave"
+     },
+     {
+      "label": "STAT",
+      "native_fs_hz": 1.0,
+      "unit": "",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "MIC",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:80.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "Sound"
+     }
+    ]
+   },
+   "emg_native_fs_hz": {
+    "EMG1-EMG2": 512.0
+   },
+   "emg_acquisition_prefilter": {
+    "EMG1-EMG2": "LP:100.00Hz HP:10.00Hz NOTCH:50"
+   },
+   "has_masseter_channel": false,
+   "annotation_rows": 1351,
+   "annotation_first_clock": "22:19:06",
+   "annotation_last_clock": "06:38:36",
+   "annotation_start_offset_s": 11220.0,
+   "annotation_event_types": {
+    "SLEEP-S2": 367,
+    "MCAP-A1": 186,
+    "SLEEP-REM": 151,
+    "SLEEP-S0": 143,
+    "SLEEP-S1": 141,
+    "SLEEP-S4": 114,
+    "MCAP-A3": 94,
+    "SLEEP-S3": 83,
+    "MCAP-A2": 72
+   },
+   "sleep_stage_counts": {
+    "W": 143,
+    "S1": 141,
+    "S2": 367,
+    "S3": 83,
+    "S4": 114,
+    "R": 151
+   },
+   "contains_bruxism_event_labels": false
+  },
+  "n3": {
+   "file": "n3.edf",
+   "n_channels": 23,
+   "ch_names": [
+    "Fp2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "F8-T4",
+    "T4-T6",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "F7-T3",
+    "T3-T5",
+    "C4-A1",
+    "ROC-LOC",
+    "EMG1-EMG2",
+    "ECG1-ECG2",
+    "DX1-DX2",
+    "SX1-SX2",
+    "SAO2",
+    "HR",
+    "PLETH",
+    "STAT",
+    "MIC"
+   ],
+   "sfreq_hz": 512.0,
+   "duration_s": 33061.0,
+   "duration_h": 9.184,
+   "meas_date": "2009-01-01 22:15:42+00:00",
+   "highpass_hz": 10.0,
+   "lowpass_hz": 30.0,
+   "emg_like_channels": [
+    "EMG1-EMG2"
+   ],
+   "header_audit": {
+    "start_date": "01.01.09",
+    "start_time": "22.15.42",
+    "record_duration_s": 1.0,
+    "records_declared_in_header": 33061,
+    "records_present_in_file": 33061.0,
+    "hours_declared": 9.184,
+    "hours_present": 9.184,
+    "truncated": false,
+    "channels": [
+     {
+      "label": "Fp2-F4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG Fp2-F4"
+     },
+     {
+      "label": "F4-C4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F4-C4"
+     },
+     {
+      "label": "C4-P4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-P4"
+     },
+     {
+      "label": "P4-O2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P4-O2"
+     },
+     {
+      "label": "F8-T4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F8-T4"
+     },
+     {
+      "label": "T4-T6",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG T4-T6"
+     },
+     {
+      "label": "FP1-F3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG FP1-F3"
+     },
+     {
+      "label": "F3-C3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F3-C3"
+     },
+     {
+      "label": "C3-P3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C3-P3"
+     },
+     {
+      "label": "P3-O1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P3-O1"
+     },
+     {
+      "label": "F7-T3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F7-T3"
+     },
+     {
+      "label": "T3-T5",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG T3-T5"
+     },
+     {
+      "label": "C4-A1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-A1"
+     },
+     {
+      "label": "ROC-LOC",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EOG"
+     },
+     {
+      "label": "EMG1-EMG2",
+      "native_fs_hz": 512.0,
+      "unit": "mV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EEG EMG1-EMG2"
+     },
+     {
+      "label": "ECG1-ECG2",
+      "native_fs_hz": 512.0,
+      "unit": "mV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG ECG1-ECG2"
+     },
+     {
+      "label": "DX1-DX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SX1-SX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SAO2",
+      "native_fs_hz": 1.0,
+      "unit": "%",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "HR",
+      "native_fs_hz": 1.0,
+      "unit": "BPM",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "PLETH",
+      "native_fs_hz": 128.0,
+      "unit": "mV",
+      "prefilter": "",
+      "transducer": "Pwave"
+     },
+     {
+      "label": "STAT",
+      "native_fs_hz": 1.0,
+      "unit": "",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "MIC",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:80.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "Sound"
+     }
+    ]
+   },
+   "emg_native_fs_hz": {
+    "EMG1-EMG2": 512.0
+   },
+   "emg_acquisition_prefilter": {
+    "EMG1-EMG2": "LP:100.00Hz HP:10.00Hz NOTCH:50"
+   },
+   "has_masseter_channel": false,
+   "annotation_rows": 1354,
+   "annotation_first_clock": "23:06:12",
+   "annotation_last_clock": "07:26:12",
+   "annotation_start_offset_s": 3030.0,
+   "annotation_event_types": {
+    "SLEEP-S2": 347,
+    "SLEEP-REM": 188,
+    "SLEEP-S4": 167,
+    "MCAP-A1": 141,
+    "SLEEP-S0": 136,
+    "SLEEP-S3": 112,
+    "MCAP-A3": 108,
+    "MCAP-A2": 106,
+    "SLEEP-S1": 49
+   },
+   "sleep_stage_counts": {
+    "W": 136,
+    "S1": 49,
+    "S2": 347,
+    "S3": 112,
+    "S4": 167,
+    "R": 188
+   },
+   "contains_bruxism_event_labels": false
+  },
+  "n5": {
+   "file": "n5.edf",
+   "n_channels": 23,
+   "ch_names": [
+    "Fp2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "F8-T4",
+    "T4-T6",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "F7-T3",
+    "T3-T5",
+    "C4-A1",
+    "ROC-LOC",
+    "EMG1-EMG2",
+    "ECG1-ECG2",
+    "DX1-DX2",
+    "SX1-SX2",
+    "SAO2",
+    "HR",
+    "PLETH",
+    "STAT",
+    "MIC"
+   ],
+   "sfreq_hz": 512.0,
+   "duration_s": 31441.0,
+   "duration_h": 8.734,
+   "meas_date": "2009-01-01 22:29:48+00:00",
+   "highpass_hz": 10.0,
+   "lowpass_hz": 30.0,
+   "emg_like_channels": [
+    "EMG1-EMG2"
+   ],
+   "header_audit": {
+    "start_date": "01.01.09",
+    "start_time": "22.29.48",
+    "record_duration_s": 1.0,
+    "records_declared_in_header": 31441,
+    "records_present_in_file": 31441.0,
+    "hours_declared": 8.734,
+    "hours_present": 8.734,
+    "truncated": false,
+    "channels": [
+     {
+      "label": "Fp2-F4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG Fp2-F4"
+     },
+     {
+      "label": "F4-C4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F4-C4"
+     },
+     {
+      "label": "C4-P4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-P4"
+     },
+     {
+      "label": "P4-O2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P4-O2"
+     },
+     {
+      "label": "F8-T4",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F8-T4"
+     },
+     {
+      "label": "T4-T6",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG T4-T6"
+     },
+     {
+      "label": "FP1-F3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG FP1-F3"
+     },
+     {
+      "label": "F3-C3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F3-C3"
+     },
+     {
+      "label": "C3-P3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C3-P3"
+     },
+     {
+      "label": "P3-O1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG P3-O1"
+     },
+     {
+      "label": "F7-T3",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG F7-T3"
+     },
+     {
+      "label": "T3-T5",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG T3-T5"
+     },
+     {
+      "label": "C4-A1",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG C4-A1"
+     },
+     {
+      "label": "ROC-LOC",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EOG"
+     },
+     {
+      "label": "EMG1-EMG2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EEG EMG1-EMG2"
+     },
+     {
+      "label": "ECG1-ECG2",
+      "native_fs_hz": 512.0,
+      "unit": "uV",
+      "prefilter": "LP:30.00Hz HP:0.30Hz NOTCH:50",
+      "transducer": "EEG ECG1-ECG2"
+     },
+     {
+      "label": "DX1-DX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SX1-SX2",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:100.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "EMG"
+     },
+     {
+      "label": "SAO2",
+      "native_fs_hz": 1.0,
+      "unit": "%",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "HR",
+      "native_fs_hz": 1.0,
+      "unit": "BPM",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "PLETH",
+      "native_fs_hz": 128.0,
+      "unit": "mV",
+      "prefilter": "",
+      "transducer": "Pwave"
+     },
+     {
+      "label": "STAT",
+      "native_fs_hz": 1.0,
+      "unit": "",
+      "prefilter": "",
+      "transducer": "Oximeter"
+     },
+     {
+      "label": "MIC",
+      "native_fs_hz": 128.0,
+      "unit": "uV",
+      "prefilter": "LP:80.00Hz HP:10.00Hz NOTCH:50",
+      "transducer": "Sound"
+     }
+    ]
+   },
+   "emg_native_fs_hz": {
+    "EMG1-EMG2": 512.0
+   },
+   "emg_acquisition_prefilter": {
+    "EMG1-EMG2": "LP:100.00Hz HP:10.00Hz NOTCH:50"
+   },
+   "has_masseter_channel": false,
+   "annotation_rows": 1553,
+   "annotation_first_clock": "22:49:48",
+   "annotation_last_clock": "07:13:18",
+   "annotation_start_offset_s": 1200.0,
+   "annotation_event_types": {
+    "MCAP-A1": 462,
+    "SLEEP-S2": 413,
+    "SLEEP-REM": 232,
+    "SLEEP-S4": 169,
+    "SLEEP-S3": 134,
+    "MCAP-A3": 60,
+    "SLEEP-S1": 49,
+    "MCAP-A2": 24,
+    "SLEEP-S0": 10
+   },
+   "sleep_stage_counts": {
+    "W": 10,
+    "S1": 49,
+    "S2": 413,
+    "S3": 134,
+    "S4": 169,
+    "R": 232
+   },
+   "contains_bruxism_event_labels": false
+  }
+ },
+ "n_records": 6,
+ "scientific_note": "Chin/submental EMG only (no masseter channel). Annotations are sleep stages and CAP A-phases; there are NO bruxism event labels. Valid uses: signal-processing demonstration and unsupervised EMG-burst statistics. Invalid: supervised bruxism detection metrics, event labels derived from sleep stages, generalisation claims from two bruxism patients."
+}

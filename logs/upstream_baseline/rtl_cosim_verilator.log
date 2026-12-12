@@ -1,0 +1,12 @@
+=== bundle (verilator) ===
+  ... 500 / 500 checked (errors so far: 0)
+==================================================
+PASS: all 500 bundle cases match the Python golden bit-for-bit.
+==================================================
+- tb/tb_bundle_cosim.sv:179: Verilog $finish
+=== encoder (verilator) ===
+  ... 500 / 500 checked (errors so far: 0)
+==================================================
+PASS: all 500 encoder cases match the Python golden bit-for-bit.
+==================================================
+- tb/tb_encoder_cosim.sv:158: Verilog $finish

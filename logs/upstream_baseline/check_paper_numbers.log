@@ -1,0 +1,86 @@
+CLAIM                           PAPER                        EXPECTED     ACTUAL  STATUS
+------------------------------------------------------------------------------------------
+split_overlap                   Table (tab:protocol)             0.00       0.00  PASS
+n_test_windows                  Abstract, Sec. V-A            493,512    493,512  PASS
+board_pooled_acc                Abstract, Table (tab:basel      72.78      72.78  PASS
+board_golden_batch              Sec. IV-B, Sec. V-A            200.00     200.00  PASS
+board_golden_stream             Sec. IV-B                      200.00     200.00  PASS
+board_vs_export_dev             Sec. IV-B, Table (tab:prot       0.00       0.00  PASS
+anchor_c_board_exact            Sec. IV-B                       72.85      72.85  PASS
+anchor_c_ref                    Table (tab:anchors)             72.85      72.85  PASS
+anchor_c_board                  Table (tab:anchors), Table      72.84      72.84  PASS
+python_spatial_mean             Sec. IV-A, Table (tab:base      72.65      72.65  PASS
+arm_spatial_mean                Table (tab:baselines)           72.65      72.65  PASS
+pl_energy                       Table (tab:baselines), Tab      11.98      11.98  PASS
+arm_energy                      Table (tab:baselines)           2,088      2,088  PASS
+energy_ratio                    Abstract, Table (tab:basel     174.00     174.29  PASS
+pl_batch_latency                Table (tab:phases), Table        4.60       4.63  PASS
+arm_batch_latency               Table (tab:baselines)          818.00     818.00  PASS
+latency_ratio                   Abstract, Sec. IV-C, Sec.      176.00     176.48  PASS
+pl_elevation_mean               Sec. IV-C                       50.00      50.43  PASS
+pl_elevation_std                Sec. IV-C                       90.00      90.02  PASS
+pl_elevation_negative           Sec. IV-C                        3.00       3.00  PASS
+pl_single_window                Sec. III                        58.00      58.00  PASS
+pl_sustained_stream             Table (tab:phases), Sec. I       7.50       7.47  PASS
+pl_throughput                   Table (tab:prior)             216,000    215,750  PASS
+slice_occupancy                 Sec. III                        96.30      96.32  PASS
+setup_slack                     Sec. III                         0.78       0.78  PASS
+hold_slack                      Sec. III                         0.26       0.26  PASS
+anchor_energy_spread            Sec. V-B                         1.00       1.42  PASS
+twist1_gap_mean                 Abstract, Table (tab:isode       6.90       6.90  PASS
+twist1_random_mean              Table (tab:isodensity)          65.75      65.75  PASS
+twist1_ci_low                   Abstract, Table (tab:isode       4.04       4.04  PASS
+twist1_ci_high                  Abstract, Table (tab:isode       9.76       9.76  PASS
+twist1_gap_min                  Sec. V-C                         1.79       1.79  PASS
+twist1_gap_max                  Sec. V-C                        11.32      11.32  PASS
+twist1_wilcoxon                 Sec. V-C                         0.03       0.03  PASS
+twist1_ttest                    Sec. V-C                      0.00770    0.00765  PASS
+twist1_silicon_informed         Table (tab:isodensity)          72.84      72.84  PASS
+twist1_silicon_random           Table (tab:isodensity)          62.51      62.51  PASS
+twist1_silicon_gap              Abstract, Table (tab:isode      10.33      10.33  PASS
+ranking_fisher                  Sec. V-D                        72.65      72.65  PASS
+ranking_informed_tie            Sec. V-D                         0.00       0.00  PASS
+ranking_identical_preds         Sec. V-D                         0.00       0.00  PASS
+ranking_jaccard_subject_min     Sec. V-D                         0.11       0.11  PASS
+ranking_jaccard_min             Sec. V-D                         0.18       0.18  PASS
+ranking_jaccard_max             Sec. V-D                         0.95       0.95  PASS
+ranking_random_full             Sec. V-D                        64.71      64.71  PASS
+ranking_random_active           Sec. V-D                        71.61      71.61  PASS
+antonio_hdc_ref_accuracy        Sec. V-D (mock review)          72.65      72.65  PASS
+antonio_hdc_ref_n_keep          Sec. V-D (mock review)          26.60      26.60  PASS
+antonio_hdc_ref_jaccard_fisher  Sec. V-D (mock review)           0.21       0.21  PASS
+antonio_stage_b_gap_vs_fisher   Sec. V-D (mock review)           0.45       0.45  PASS
+native_d128_hdc_ref             Sec. VI / narrow datapath       68.08      68.08  PASS
+native_d256_hdc_ref_spatial     H1 narrow design / iso-wid      69.76      69.76  PASS
+native_d256_hdc_ref_pooled      H1 narrow design / iso-wid      69.82      69.82  PASS
+native_d_gather_k128_hdc_ref    Sec. VI — Option E gather       72.65      72.65  PASS
+native_d_gap_gather_vs_d256     H1 narrow design                 2.89       2.89  PASS
+native_d_gather_bit_exact       Sec. VI — Option E               1.00       1.00  PASS
+lut_core_baseline_ooc           Sec. VI / resource table       28,600     28,600  PASS
+lut_core_narrow_ooc             Sec. VI / resource table        3,794      3,794  PASS
+lut_core_reduction_factor       Sec. VI                          7.50       7.54  PASS
+lut_integrated_narrow_placed    Issue #31 / narrow PL          10,601     10,601  PASS
+core_cycles_baseline            Sec. VI timing                 287.00     287.00  PASS
+core_cycles_narrow              Sec. VI timing                  63.00      63.00  PASS
+seed_acc_min                    Sec. V-E                        72.20      72.22  PASS
+seed_acc_max                    Sec. V-E                        73.40      73.37  PASS
+seed_gap_min                    Sec. V-E                         5.55       5.55  PASS
+seed_gap_max                    Sec. V-E                         8.79       8.79  PASS
+twist2_local                    Table (tab:twist2)              67.66      67.66  PASS
+twist2_pooled                   Table (tab:twist2)              66.64      66.64  PASS
+twist2_gap                      Abstract, Table (tab:twist       1.02       1.02  PASS
+twist2_36_keep32_local          Table (tab:twist2_36)           60.91      60.91  PASS
+twist2_36_keep32_pooled         Table (tab:twist2_36)           63.50      63.50  PASS
+twist2_36_keep32_gap            Abstract, Table (tab:twist      -2.59      -2.59  PASS
+twist2_36_lossless_gap          Abstract, Table (tab:twist       0.00       0.00  PASS
+twist2_36_unpruned              Table (tab:twist2_36)           59.87      59.87  PASS
+encoder_stage_b_lit             Table (tab:encoder)             90.17      90.17  PASS
+encoder_stage_b_hdc2            Table (tab:encoder)             89.37      89.37  PASS
+encoder_rtl_4bind               Table (tab:encoder)             73.28      73.28  PASS
+encoder_rtl_deployed            Table (tab:encoder)             72.89      72.89  PASS
+hook_a_flat                     Sec. V-B                         0.00       0.00  PASS
+active_support_min              Sec. IV-D, Sec. VI             203.00     203.00  PASS
+active_support_max              Sec. IV-D, Sec. VI             210.00     209.80  PASS
+active_support_ranking_run      Sec. V-D                       209.00     208.80  PASS
+
+82/82 claims verified

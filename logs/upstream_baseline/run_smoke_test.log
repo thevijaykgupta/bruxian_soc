@@ -1,0 +1,15 @@
+[1/6] permute vs tb_xor_permute golden
+[2/6] bundle threshold matches RTL (n_accum >> 1)
+  OK  threshold 10 -> 1
+  OK  threshold 9 -> 0
+[3/6] bind + permute pipeline
+  OK  output shape
+[4/6] EMG record encoding + classify
+  OK  class id in range
+[5/6] Twist 1 informed vs random masks
+  OK  same density
+  OK  masks differ
+[6/6] Twist 2 cross-subject experiment (synthetic subjects)
+  OK  pooled accuracy is float
+
+All smoke tests passed.
