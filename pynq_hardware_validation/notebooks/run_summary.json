@@ -1,0 +1,35 @@
+{
+ "env": {
+  "pynq": "3.1.1",
+  "python": "3.10.4",
+  "kernel": "6.6.10-xilinx-v2024.1-g3c0eca68c652",
+  "uid": 0,
+  "sha256": {
+   "hdc_bruxism.bit": "78f3c14df123deeaff1315f64aa1c25f4b27903149d0b1b2bf8da3c9acc48730",
+   "hdc_bruxism.hwh": "dee2a7e34fdc271722d20a1cad6e3e504ccad9513f7ae452477c23274ad36bab"
+  },
+  "fpga_state": "operating"
+ },
+ "notebooks": {
+  "01_hardware_self_test": {
+   "ok": true,
+   "seconds": 18.4,
+   "error": null
+  },
+  "02_model_init_and_inference": {
+   "ok": true,
+   "seconds": 20.2,
+   "error": null
+  },
+  "03_on_device_personalisation": {
+   "ok": true,
+   "seconds": 21.9,
+   "error": null
+  },
+  "04_benchmark": {
+   "ok": true,
+   "seconds": 17.2,
+   "error": null
+  }
+ }
+}

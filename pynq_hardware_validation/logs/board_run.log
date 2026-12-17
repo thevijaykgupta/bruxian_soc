@@ -1,0 +1,4 @@
+01_hardware_self_test OK
+02_model_init_and_inference OK
+03_on_device_personalisation OK
+04_benchmark OK
