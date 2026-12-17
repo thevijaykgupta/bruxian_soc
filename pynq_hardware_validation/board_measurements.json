@@ -1,0 +1,13 @@
+{
+ "backend": "PYNQ-Z2 programmable logic",
+ "D": 2000,
+ "n_windows": 512,
+ "fclk_mhz": 100.0,
+ "cycles_inference": 1905,
+ "cycles_learning_1pass": 2055,
+ "pl_latency_us": 19.05,
+ "end_to_end_us_per_window_incl_dma_python": 445.6121269531543,
+ "software_reference_us_per_window_on_this_cpu": 5882.082687499234,
+ "power_idle_w_measured": null,
+ "power_active_w_measured": null
+}

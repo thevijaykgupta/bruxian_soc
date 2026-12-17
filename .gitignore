@@ -13,3 +13,11 @@ rtl/vivado/*.jou
 pynq_deployment/data/
 pynq_deployment/overlay/*.bit
 .pytest_cache/
+
+# local manuscript build intermediates and duplicate packaging copies
+P34_IEEE_Access_paper/
+P34_IEEE_Access_paper.zip
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
